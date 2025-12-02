@@ -101,7 +101,7 @@
     margin-bottom: 35px;
     font-weight: 600;
   }
-
+ 
   .form-line {
     display: flex;
     align-items: center;
@@ -242,8 +242,9 @@
         
         <!-- ===== VIDEO SECTION ===== -->
         <div class="col-lg-6" style="margin-top: 80px;">
-          <video id="player" class="img-fluid rounded-3 shadow-sm" playsinline controls>
-            <source src="static/videos/11.mp4" type="video/mp4" />
+          <video id="player" class="img-fluid rounded-3 shadow-sm w-100" playsinline controls
+           style="height:360px; max-height:360px; object-fit:cover;">
+            <source src="static/videos/5.mov" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
@@ -254,20 +255,17 @@
             KEEPING IT IN THE FAMILY
           </h2>
           <p class="lead" style="font-size:15px; margin-top:20px;">
-            Taj Indian is a family run restaurant and we extend a typically Italian warm welcome to our customers. 
-            We serve classical Italian cuisine in a relaxed, friendly atmosphere. <br><br>
+            Taj Indian Restaurant offers authentic Indian cuisine, often with a local touch, focusing on flavorful curries from  indian cuisine and startters from a traditional tandoor oven. <br>
+             Taj Indian offers authentic  Indian cuisine served in comfortable  surroundings, meaning you can indulge in the most delicious food around, while relaxing with friends and family. <br>
+              Immerse yourself in what can only be described as one of the best Indian restaurant to be found in Almeria (Arboleas). A welcoming atmosphere for both locals and tourists. 
+              </p><br>
+            <h4 style="font-family:'Playfair Display', serif; font-size:15px;">
+           ATMOSPHERE AND SERVICE
+          </h4>
+        <p class="lead" style="font-size:15px; margin-top:20px;">
+            Authentic experience: Taj Indian Restaurant aim to provide an authentic Indian dining experience, sometimes blending traditional recipes with local sensibilities. <br>
 
-            Enjoy authentic pizza and pasta, succulent steaks or sumptuous seafood, complemented by a selection 
-            of both classic and contemporary sauces.<br><br>
-
-            At Taj Indian we take pride in using only fresh, high quality produce, sourced from local suppliers. <br><br>
-
-            We guarantee our customers fresh, natural flavours, free from additives. <br><br>
-
-            Taj Indian has a warm and welcoming atmosphere and a typical Italian feel. <br><br>
-
-            The interior is both stylish and relaxed. Intimate surroundings make it perfect for a romantic evening 
-            or a family gathering – Italian style!
+            Friendly and attentive staff: Staff are friendly, welcoming, and attentive to customer needs.
           </p>
         </div>
       </div>
@@ -298,7 +296,7 @@
           Taj Indian Menu
         </a>
           </li>
-          <li>
+          <!-- <li>
         <a class="dropdown-item" href="static/menu/taj-christmas.pdf" target="_blank">
           Taj Indian Christmas
         </a>
@@ -312,7 +310,7 @@
         <a class="dropdown-item" href="static/menu/taj-xmas-lunch-evening.pdf" target="_blank">
           Taj Indian Xmas Lunch & Evening
         </a>
-          </li>
+          </li> -->
         </ul>
       </div>
 
@@ -320,7 +318,7 @@
       <div id="menuSlider" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-inner rounded-3 shadow" style="overflow:hidden;">
           <div class="carousel-item active">
-            <img src="https://puertovallarta.hotelmousai.com/blog/assets/img/Top-10-Traditional-Foods-in-Italy.jpg"
+            <img src="static\images\8.jpg"
               class="d-block w-100"
               style="height:780px; object-fit:cover;">
           </div>
@@ -346,38 +344,17 @@
   <div class="container text-center">
     <!-- Section Title -->
     <h2 style="font-family:'Playfair Display', serif; font-size:32px; font-weight:600; letter-spacing:1px; margin-bottom:40px;">
-      LATEST OFFERS
+      DAILY LUNCH MENU
     </h2>
 
     <!-- Offer Box -->
-    <div class="offer-box mx-auto p-4 p-md-5" 
-         style="max-width:750px; border:1px solid #222; background-color:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.05);">
+    <div class="offer-box mx-auto p-6 p-md-8" 
+       style="max-width:1050px; border:1px solid #222; background-color:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.05);">
+      <img src="static/images/image.png" alt="Special Offer" class="img-fluid rounded" style="width:150%; height:auto;">
+    </div>
 
-      <!-- Small Icon -->
-      <div class="d-flex justify-content-center align-items-center mb-3" style="font-size:15px; color:#444;">
-        <span style="border:2px solid #555; border-radius:50%; width:30px; height:30px; display:flex; align-items:center; justify-content:center;">
-          ⦿
-        </span>
-      </div>
+</div>
 
-      <!-- Title -->
-      <h4 style="font-family:'Playfair Display', serif; font-weight:700; color:#333; margin-bottom:20px;">
-        Sunday Lunch
-      </h4>
-
-      <!-- Content -->
-      <p style="color:#444; font-size:16px; line-height:1.5; margin-bottom:15px;">
-        Traditional Sunday lunch served every Sunday at Rialtos from 12:00pm until 5:30pm
-      </p>
-      <p style="color:#444; font-size:16px; line-height:1.5; margin-bottom:15px;">
-        Choose from our delicious range of traditional roasts as well as fish and vegetarian dishes
-      </p>
-      <p style="color:#444; font-size:16px; line-height:1.5; margin-bottom:15px;">
-        Regular Menu also available all day
-      </p>
-      <p style="color:#444; font-size:16px; line-height:1.5;">
-        Roasts end at 5:30pm however the regular menu is available until 9:00pm
-      </p>
     </div>
   </div>
 </section>
@@ -396,7 +373,7 @@
         <form action="reservations.php" method="get">
           <!-- People -->
           <div class="form-line">
-            <i class="fas fa-users"></i>
+            <i class="fa-solid fa-users"></i>
             <select name="guests" required>
               <?php
                 for($i=1; $i<=36; $i++){
@@ -416,7 +393,7 @@
 
 
           <!-- Button -->
-          <button type="submit" class="btn btn-reserve mt-3" style="border:2px solid #0f0;">RESERVE NOW</button>
+          <button type="submit" name="submit" class="btn btn-reserve mt-3" style="border:2px solid #0f0;">RESERVE NOW</button>
         </form>
       </div>
     </div>
@@ -427,28 +404,27 @@
 <!-- GALLERY -->
 
 <section class="gallery">
-  <div class="container">
+  <div class="row">
     <h2 style="font-family:'Playfair Display', serif; font-size:34px;" class="text-center mb-4">Gallery</h2>
     <div class="row g-0">
       <?php
         $images = [
-          "static/images/1.jpg",
+          "static/images/11.jpg",
           "static/images/2.jpg",
           "static/images/3.jpg",
-          "static/images/4.jpg",
-          "static/images/7.jpg",
-          "static/images/5.jpg",
-          "static/images/1.jpg",
-          "static/images/8.jpg"
+          "static/images/13.jpg",
+          "static/images/16.jpg",
+          "static/images/18.jpg",
+          "static/images/10.jpg",
+          "static/images/9.jpg"
         ];
         foreach($images as $idx => $img){
-          // Remove padding for first and last image in each row
           $colClass = 'col-6 col-md-3';
           $style = 'cursor:pointer;';
-          if ($idx % 4 == 0) $style .= 'padding-left:0;width:100%; margin-left:-50px';
-          if ($idx % 4 == 3) $style .= 'padding-right:0';
+          if ($idx % 4 == 0) $style .= 'padding-left:0;width:100%;';
+          if ($idx % 4 == 3) $style .= 'padding-right:0;width:110%';
           if ($idx % 4 == 2) $style .= 'padding-right:0';
-          if ($idx % 4 == 1) $style .= 'padding-right:0';
+          if ($idx % 4 == 1) $style .= 'padding-right:0;width:100%';
           echo '<div class="'.$colClass.'" style="padding:0;">
                   <img src="'.$img.'" alt="" class="rounded gallery-img" style="'.$style.'">
                 </div>';
@@ -478,11 +454,11 @@
         <h2>FUNCTION ROOM</h2>
         <p>Altogether Taj Indian has a capacity of 200 people including a function room available for up to 100 people. Furnished to a high standard, our function room is perfect for weddings, birthdays, banquets or special occasions — we would also welcome charity nights, for which we would offer a special package with a warm welcome for a drinks reception.</p>
         <p>We can cater a bespoke menu for your every need. You can tailor your package from our main menu and leave the rest to us for the perfect event.</p>
-        <form>
+        <form action="function.php">
           <input type="text" class="form-control" name="name" placeholder="Name" required>
           <input type="email" class="form-control" name="email" placeholder="Email" required>
           <input type="text" class="form-control" name="phone" placeholder="Phone Number" required>
-          <button type="submit" class="btn">ENQUIRE NOW</button>
+          <button type="submit" class="btn" name="submit">ENQUIRE NOW</button>
         </form>
       </div>
     </div>
@@ -534,13 +510,16 @@
         <br>
         <i class="bi bi-facebook" style="color:#f8b400;"></i>
         &nbsp; <a href="https://www.facebook.com/share/1GS4mYsj9t/" target="_blank" style="color:#f8b400; text-decoration:none;">Visit our Facebook Page</a>
+        <br>
+        <i class="bi bi-instagram" style="color:#f8b400;"></i>
+        &nbsp; <a href="https://www.instagram.com/tajindia_arbolea?igsh=MWU3MHh6czZmeHIyMg%3D%3D&utm_source=qr" target="_blank" style="color:#f8b400; text-decoration:none;">Follow us on Instagram</a>
       </p>
       </div>
       <!-- Message Form -->
       <div class="col-md-6">
       <form method="post" action="send-message.php" class="bg-dark p-4 rounded shadow-sm">
         <div class="mb-3">
-        <label for="email" class="form-label text-light">Email Address</label>
+        <label for="email" class="form-label text-light" >Email Address</label>
         <input type="email" class="form-control" id="email" name="email" required placeholder="your@email.com">
         </div>
         <div class="mb-3">
@@ -551,7 +530,7 @@
         <label for="message" class="form-label text-light">Message</label>
         <textarea class="form-control" id="message" name="message" rows="4" required placeholder="Type your message here"></textarea>
         </div>
-        <button type="submit" class="btn btn-primary" style="background:#f8b400; color:#222; border:none; font-weight:600;">Send Message</button>
+        <button type="submit" name="submit" class="btn btn-primary" style="background:#f8b400; color:#222; border:none; font-weight:600;">Send Message</button>
       </form>
       </div>
     </div>
