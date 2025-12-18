@@ -1,0 +1,9 @@
+body { font-family: 'Poppins', sans-serif; }
+.admin-card { border-radius:14px; transition:.2s; }
+.admin-card:hover { transform: translateY(-3px); }
+.search-wrapper { position:relative; }
+.search-wrapper i {
+  position:absolute; left:14px; top:50%;
+  transform:translateY(-50%); color:#999;
+}
+.search-input { border-radius:30px; padding-left:40px; }

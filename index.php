@@ -1,5 +1,5 @@
 <?php
-// home.php
+// index.php
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -62,7 +62,12 @@
     .specials .content{ position:relative; z-index:2; }
 
     /* gallery */
-    .gallery img{ width:150%; height:300px; object-fit:cover; border-radius:8px; margin-left:-50px;margin-right:-50px; }
+    .gallery img{ width:100%; height:100%; object-fit:cover; border-radius:8px; display:block; }
+    .gallery .grid-item { padding:4px; }
+    .gallery .carousel-item img { height:420px; object-fit:cover; width:100%; border-radius:8px; }
+    @media (max-width:480px){
+      .gallery .carousel-item img { height:320px; }
+    }
 
     /* reservation form */
     .res-form .form-control{ border-radius:8px; }
@@ -72,98 +77,98 @@
     @media (max-width:768px){ .hero { min-height:480px; } .brand-title{ font-size:38px; } }
 
     .reservation-section {
-    background-color: #f7f7f7;
-    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/019/526/878/small/3d-white-wave-texture-background-concept-free-vector.jpg');
-  }
-
-  .reservation-box {
-    background: #fff;
-    border-radius: 10px;
-    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-    max-width: 700px;
-    width: 100%;
-    text-align: center;
-    padding: 40px 60px;
-  }
-
-  .reservation-box h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 28px;
-    color: #222;
-    margin-bottom: 10px;
-  }
-
-  .reservation-box h5 {
-    color: #e63946;
-    font-size: 14px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    margin-bottom: 35px;
-    font-weight: 600;
-  }
- 
-  .form-line {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid #ccc;
-    padding: 12px 0;
-    margin-bottom: 25px;
-  }
-
-  .form-line i {
-    font-size: 24px;
-    color: #777;
-    margin-right: 10px;
-    flex-shrink: 0;
-  }
-
-  .form-line select,
-  .form-line input {
-    border: none;
-    outline: none;
-    width: 100%;
-    font-size: 16px;
-    color: #e63946;
-    background: transparent;
-    appearance: none;
-    padding: 0;
-  }
-
-  .form-line select:focus,
-  .form-line input:focus {
-    outline: none;
-    box-shadow: none;
-  }
-
-  .form-line .dropdown-icon {
-    color: #777;
-    font-size: 18px;
-    margin-left: 10px;
-  }
-
-  .btn-reserve {
-    background-color: #e63946;
-    border: none;
-    color: #fff;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 10px 30px;
-    border-radius: 50px;
-    transition: all 0.3s ease;
-  }
-
-  .btn-reserve:hover {
-    background-color: #c72d3d;
-  }
-
-  @media (max-width: 576px) {
-    .reservation-box {
-      padding: 25px;
+      background-color: #f7f7f7;
+      background-image: url('https://static.vecteezy.com/system/resources/thumbnails/019/526/878/small/3d-white-wave-texture-background-concept-free-vector.jpg');
     }
-  }
 
-  /* === Function Room Section === */
+    .reservation-box {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+      padding: 40px 60px;
+    }
+
+    .reservation-box h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .reservation-box h5 {
+      color: #e63946;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 35px;
+      font-weight: 600;
+    }
+   
+    .form-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ccc;
+      padding: 12px 0;
+      margin-bottom: 25px;
+    }
+
+    .form-line i {
+      font-size: 24px;
+      color: #777;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+
+    .form-line select,
+    .form-line input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 16px;
+      color: #e63946;
+      background: transparent;
+      appearance: none;
+      padding: 0;
+    }
+
+    .form-line select:focus,
+    .form-line input:focus {
+      outline: none;
+      box-shadow: none;
+    }
+
+    .form-line .dropdown-icon {
+      color: #777;
+      font-size: 18px;
+      margin-left: 10px;
+    }
+
+    .btn-reserve {
+      background-color: #e63946;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      padding: 10px 30px;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-reserve:hover {
+      background-color: #c72d3d;
+    }
+
+    @media (max-width: 576px) {
+      .reservation-box {
+        padding: 25px;
+      }
+    }
+
+    /* === Function Room Section === */
     .function-room {
       background-color: #fff;
       padding: 50px 0;
@@ -209,6 +214,20 @@
     .function-room .btn:hover {
       background-color: #333;
     }
+
+    /* footer fixed bottom styling tweak so it doesn't cover small screens content */
+    .bottom-fixed {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background:#0b0b0b;
+      z-index:999;
+      padding:10px 0;
+    }
+
+    /* ensure body bottom padding so content not hidden behind the fixed footer */
+    body { padding-bottom: 70px; }
   </style>
 </head>
 <body>
@@ -223,7 +242,7 @@
       <div class="row">
         <div class="col-12 px-0">
           <div class="position-relative w-100" style="height:590px; overflow:hidden;">
-            <video src="static/videos/7.mov" class="w-100 h-100 object-fit-cover" autoplay muted loop playsinline style="position:absolute; top:0; left:0;"></video>
+            <video src="static/videos/7.mp4" class="w-100 h-100 object-fit-cover" autoplay muted loop playsinline style="position:absolute; top:0; left:0;"></video>
             <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center" style="z-index:2; color:#fff;">
               
             </div>
@@ -244,7 +263,7 @@
         <div class="col-lg-6" style="margin-top: 80px;">
           <video id="player" class="img-fluid rounded-3 shadow-sm w-100" playsinline controls
            style="height:360px; max-height:360px; object-fit:cover;">
-            <source src="static/videos/5.mov" type="video/mp4" />
+            <source src="static/videos/5.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
@@ -265,7 +284,7 @@
         <p class="lead" style="font-size:15px; margin-top:20px;">
             Authentic experience: Taj Indian Restaurant aim to provide an authentic Indian dining experience, sometimes blending traditional recipes with local sensibilities. <br>
 
-            Friendly and attentive staff: Staff are friendly, welcoming, and attentive to customer needs.
+            Friendly and attentive staff: Staff are friendly, welcoming, and attentive to customer needs.
           </p>
         </div>
       </div>
@@ -296,21 +315,6 @@
           Taj Indian Menu
         </a>
           </li>
-          <!-- <li>
-        <a class="dropdown-item" href="static/menu/taj-christmas.pdf" target="_blank">
-          Taj Indian Christmas
-        </a>
-          </li>
-          <li>
-        <a class="dropdown-item" href="static/menu/taj-inner.pdf" target="_blank">
-          Taj Indian Inner
-        </a>
-          </li>
-          <li>
-        <a class="dropdown-item" href="static/menu/taj-xmas-lunch-evening.pdf" target="_blank">
-          Taj Indian Xmas Lunch & Evening
-        </a>
-          </li> -->
         </ul>
       </div>
 
@@ -361,84 +365,97 @@
 </section><hr>
 
 
-  <!-- RESERVATION CTA + FORM -->
-   <section id="reservation">
-  <section class="reservation-section py-4">
-  <div class="container">
-    <div class="d-flex justify-content-center align-items-center">
-      <div class="reservation-box">
-        <h2>Complete your reservation</h2>
-        <h5>SELECT NUMBER OF PEOPLE & DATE </h5>
+  <!-- RESERVATION CTA (link to full reservation page) -->
+  <section id="reservation">
+    <section class="reservation-section py-4">
+      <div class="container">
+        <div class="d-flex justify-content-center align-items-center">
+          <div class="reservation-box">
+            <h2>Complete your reservation</h2>
+            <h5>SELECT NUMBER OF PEOPLE & DATE</h5>
 
-        <form action="reservations.php" method="get">
-          <!-- People -->
-          <div class="form-line">
-            <i class="fa-solid fa-users"></i>
-            <select name="guests" required>
-              <?php
-                for($i=1; $i<=36; $i++){
-                  echo "<option value='$i'>$i </option>";
-                }
-              ?>
-            </select>
-            <i class="fas fa-chevron-down dropdown-icon"></i>
+            <!-- Replaced the inline reservation form with a single link to the reservation page -->
+            <div class="text-center mt-4">
+              <a href="home.php" class="btn btn-reserve mt-3" role="button" style="border:2px solid #0f0;">
+                RESERVE NOW
+              </a>
+            </div>
+
           </div>
-
-          <!-- Date -->
-          <div class="form-line">
-            <i class="fas fa-calendar-alt"></i>
-            <input type="date" name="date" required>
-            <i class="fas fa-chevron-down dropdown-icon"></i>
-          </div>
-
-
-          <!-- Button -->
-          <button type="submit" name="submit" class="btn btn-reserve mt-3" style="border:2px solid #0f0;">RESERVE NOW</button>
-        </form>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
+  </section>
 
 
 <!-- GALLERY -->
 
-<section class="gallery">
-  <div class="row">
+<section class="gallery py-5">
+  <div class="container">
     <h2 style="font-family:'Playfair Display', serif; font-size:34px;" class="text-center mb-4">Gallery</h2>
-    <div class="row g-0">
-      <?php
-        $images = [
-          "static/images/11.jpg",
-          "static/images/2.jpg",
-          "static/images/3.jpg",
-          "static/images/13.jpg",
-          "static/images/16.jpg",
-          "static/images/18.jpg",
-          "static/images/10.jpg",
-          "static/images/9.jpg"
-        ];
-        foreach($images as $idx => $img){
-          $colClass = 'col-6 col-md-3';
-          $style = 'cursor:pointer;';
-          if ($idx % 4 == 0) $style .= 'padding-left:0;width:100%;';
-          if ($idx % 4 == 3) $style .= 'padding-right:0;width:110%';
-          if ($idx % 4 == 2) $style .= 'padding-right:0';
-          if ($idx % 4 == 1) $style .= 'padding-right:0;width:100%';
-          echo '<div class="'.$colClass.'" style="padding:0;">
-                  <img src="'.$img.'" alt="" class="rounded gallery-img" style="'.$style.'">
-                </div>';
-        }
-      ?>
+
+    <?php
+      // your images
+      $images = [
+        "static/images/11.jpg",
+        "static/images/2.jpg",
+        "static/images/3.jpg",
+        "static/images/13.jpg",
+        "static/images/16.jpg",
+        "static/images/18.jpg",
+        "static/images/10.jpg",
+        "static/images/9.jpg"
+      ];
+    ?>
+
+    <!-- MOBILE: single-image carousel (visible on small screens only) -->
+    <div id="mobileGalleryCarousel" class="carousel slide d-block d-md-none mb-4" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <?php foreach($images as $idx => $img): ?>
+          <button type="button" data-bs-target="#mobileGalleryCarousel" data-bs-slide-to="<?php echo $idx; ?>" <?php if($idx===0) echo 'class="active" aria-current="true"'; ?> aria-label="Slide <?php echo $idx+1; ?>"></button>
+        <?php endforeach; ?>
+      </div>
+      <div class="carousel-inner">
+        <?php foreach($images as $idx => $img): ?>
+          <div class="carousel-item <?php echo $idx===0 ? 'active' : ''; ?>">
+            <img src="<?php echo $img; ?>" class="d-block w-100 mobile-carousel-img" alt="Gallery image <?php echo $idx+1; ?>" data-src="<?php echo $img; ?>">
+          </div>
+        <?php endforeach; ?>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#mobileGalleryCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#mobileGalleryCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
-  </div>
-  <!-- Modal -->
-  <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-xl">
-      <div class="modal-content bg-transparent border-0">
-        <img id="modalImage" src="" class="w-100 rounded" style="max-height:90vh; object-fit:contain;">
+
+    <!-- DESKTOP/TABLET: grid gallery (visible on md+ only) -->
+    <div class="row g-0 d-none d-md-flex">
+      <?php foreach($images as $idx => $img):
+        // compute classes similar to your previous logic if you want
+        $colClass = 'col-6 col-md-3 grid-item';
+        $style = 'cursor:pointer;';
+        // (optionally tweak sizes)
+      ?>
+        <div class="<?php echo $colClass; ?>" style="padding:8px;">
+          <img src="<?php echo $img; ?>" alt="" class="rounded gallery-img" style="height:220px; width:100%;">
+        </div>
+      <?php endforeach; ?>
+    </div>
+
+    <!-- Modal (shared) -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-transparent border-0">
+          <img id="modalImage" src="" class="w-100 rounded" style="max-height:90vh; object-fit:contain;">
+        </div>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -451,10 +468,10 @@
         <img src="static/images/4.png"  class="img-fluid rounded shadow" style="height:450px">
       </div>
       <div class="col-md-6">
-        <h2>FUNCTION ROOM</h2>
-        <p>Altogether Taj Indian has a capacity of 200 people including a function room available for up to 100 people. Furnished to a high standard, our function room is perfect for weddings, birthdays, banquets or special occasions — we would also welcome charity nights, for which we would offer a special package with a warm welcome for a drinks reception.</p>
+      <h2>FUNCTIONS</h2>
+        <p>Altogether Taj Indian has a capacity of 62 people including a  extra space avaliable for upto 100 people.Furnished to a high standard, our restaurant is perfect for birthday parties or special occasions.</p>
         <p>We can cater a bespoke menu for your every need. You can tailor your package from our main menu and leave the rest to us for the perfect event.</p>
-        <form action="function.php">
+        <form action="function.php" method="post">
           <input type="text" class="form-control" name="name" placeholder="Name" required>
           <input type="email" class="form-control" name="email" placeholder="Email" required>
           <input type="text" class="form-control" name="phone" placeholder="Phone Number" required>
@@ -537,7 +554,7 @@
 <br><br>
     <!-- Bottom Line -->
     <div class="row">
-      <div class="col text-center" style="position:fixed; left:0; right:0; bottom:0; background:#0b0b0b; z-index:999; padding:10px 0;">
+      <div class="col text-center bottom-fixed">
         <small style="color:#888;">© <?php echo date("Y"); ?> Taj Indian Restaurant — All Rights Reserved</small>
         <br>
         <small style="color:#555;"> <a href="#home" style="color:#f8b400; text-decoration:none;">Taj Indian</a></small>
@@ -553,5 +570,50 @@
 <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Open modal when a gallery image is clicked (works for grid and mobile carousel)
+  document.addEventListener('DOMContentLoaded', function () {
+    // Bootstrap modal instance
+    var galleryModalEl = document.getElementById('galleryModal');
+    var modalImage = document.getElementById('modalImage');
+    var galleryModal = new bootstrap.Modal(galleryModalEl, {});
+
+    // handle clicks on grid images
+    document.querySelectorAll('.gallery-img').forEach(function(img){
+      img.addEventListener('click', function(e){
+        var src = e.currentTarget.getAttribute('src') || e.currentTarget.dataset.src;
+        modalImage.setAttribute('src', src);
+        galleryModal.show();
+      });
+    });
+
+    // handle clicks on mobile carousel images
+    document.querySelectorAll('#mobileGalleryCarousel .mobile-carousel-img').forEach(function(img){
+      img.addEventListener('click', function(e){
+        var src = e.currentTarget.getAttribute('src') || e.currentTarget.dataset.src;
+        modalImage.setAttribute('src', src);
+        galleryModal.show();
+      });
+    });
+
+    // Optional: pause carousel when modal opens, resume when closed
+    var mobileCarouselEl = document.getElementById('mobileGalleryCarousel');
+    if (mobileCarouselEl) {
+      mobileCarouselEl.addEventListener('slid.bs.carousel', function () {
+        // no-op, placeholder if you want to do something on slide
+      });
+      galleryModalEl.addEventListener('show.bs.modal', function () {
+        // pause carousel when modal shown
+        var carousel = bootstrap.Carousel.getInstance(mobileCarouselEl);
+        if (carousel) carousel.pause();
+      });
+      galleryModalEl.addEventListener('hidden.bs.modal', function () {
+        var carousel = bootstrap.Carousel.getInstance(mobileCarouselEl);
+        if (carousel) carousel.cycle();
+      });
+    }
+  });
+</script>
 </body>
 </html>
